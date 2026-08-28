@@ -2,7 +2,7 @@
 
 > 从 TensorFlow 2.22.0 源码快照出发，沿着 `tf.matmul`、`tf.function`、`GradientTape`、`model.fit` 和 TFLite `Invoke` 追踪到 runtime、kernel 与部署边界。
 
-在线阅读：<https://hanqing.github.io/tensorflow-dg-ai-notes/>
+在线阅读：<https://axecode.github.io/tensorflow-dg-ai-notes/>
 
 ## 内容结构
 
